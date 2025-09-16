@@ -1,0 +1,2 @@
+# jananigopi
+store manager
